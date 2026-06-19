@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="images\2162011ffde53e01a8be03220be8d3ed.jpg" />
+    <None Remove="images\28a7e8a4f5adcbd8a1a4b5578689d51a.jpg" />
+    <None Remove="images\4ba97508cca93e0aeca1692d5a276428.jpg" />
+    <None Remove="images\4ee602c19b5c1928b236c297eae00012.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="images\2162011ffde53e01a8be03220be8d3ed.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\28a7e8a4f5adcbd8a1a4b5578689d51a.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\4ba97508cca93e0aeca1692d5a276428.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\4ee602c19b5c1928b236c297eae00012.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

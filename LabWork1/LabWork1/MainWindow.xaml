@@ -1,0 +1,54 @@
+﻿<Window x:Class="LabWork1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:LabWork1"
+        mc:Ignorable="d"
+        Title="Process Manager" Height="400" Width="600">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="10">
+            <Button x:Name="StartTaskButton" Content="Запустить новую задачу" Width="150" Height="30" Click="StartTaskButton_Click"/>
+            <Button x:Name="RefreshButton" Content="Обновить" Width="100" Height="30" Click="RefreshButton_Click"  Margin="10,0,0,0"/>
+            <Button x:Name="StopTaskButton" Content="Снять задачу" Width="100" Height="30" Click="StopTaskButton_Click"  Margin="10,0,0,0"/>
+            <Button x:Name="KillAllProcessesButton" Content="Завершить дерево процессов" Width="150" Height="30" Click="KillAllProcessesButton_Click"  Margin="10,0,0,0"/>
+        </StackPanel>
+
+        <TabControl x:Name="MainTabControl" Grid.Row="1">
+            <TabItem Header="Процессы">
+                <Grid>
+                    <ListView x:Name="ProcessListView">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Имя" Width="120" DisplayMemberBinding="{Binding Name}"/>
+                                <GridViewColumn Header="ИД процесса" Width="120" DisplayMemberBinding="{Binding Id}"/>
+                                <GridViewColumn Header="Память" Width="120" DisplayMemberBinding="{Binding MemoryUsage}"/>
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </Grid>
+            </TabItem>
+            <TabItem Header="Приложения">
+                <Grid>
+                    <ListView x:Name="ApplicationListView">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Приложение" Width="250" DisplayMemberBinding="{Binding ApplicationTitle}"/>
+                                <GridViewColumn Header="Время запуска" Width="150" DisplayMemberBinding="{Binding StartTime}"/>
+                            </GridView>
+                        </ListView.View>
+                    </ListView>
+                </Grid>
+            </TabItem>
+        </TabControl>
+        <StatusBar Grid.Row="2">
+            <TextBlock x:Name="StatusTextBlock" Text="Запущено процессов: 0"/>
+        </StatusBar>
+    </Grid>
+</Window>

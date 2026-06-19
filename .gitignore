@@ -1,0 +1,64 @@
+## Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Visual Studio
+.vs/
+.vscode/
+
+## Logs
+*.log
+
+## Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## Rider / ReSharper (если вдруг занесло)
+.idea/
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+.nuget/
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Publish output
+publish/
+PublishOutput/
+
+## Dotnet tools
+.dotnet/
+
+## EF Core
+Migrations/*Designer.cs
+Migrations/*Snapshot.cs
+
+## OS junk
+.DS_Store
+Thumbs.db
+
+## Secrets (очень важно)
+secrets.json
+appsettings.*.Secret.json
+
+## Crash dumps
+*.dmp

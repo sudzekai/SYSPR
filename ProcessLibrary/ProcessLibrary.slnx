@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LabWork23/LabWork23.csproj" />
+  <Project Path="ProcessLibrary/ProcessLibrary.csproj" />
+</Solution>

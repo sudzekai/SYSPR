@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assest\1.png" />
+    <None Remove="Assest\10.jpg" />
+    <None Remove="Assest\2.png" />
+    <None Remove="Assest\3.png" />
+    <None Remove="Assest\4.png" />
+    <None Remove="Assest\5.png" />
+    <None Remove="Assest\6.png" />
+    <None Remove="Assest\7.png" />
+    <None Remove="Assest\8.png" />
+    <None Remove="Assest\9.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assest\1.png" />
+    <Resource Include="Assest\10.jpg" />
+    <Resource Include="Assest\2.png" />
+    <Resource Include="Assest\3.png" />
+    <Resource Include="Assest\4.png" />
+    <Resource Include="Assest\5.png" />
+    <Resource Include="Assest\6.png" />
+    <Resource Include="Assest\7.png" />
+    <Resource Include="Assest\8.png" />
+    <Resource Include="Assest\9.png" />
+  </ItemGroup>
+
+</Project>

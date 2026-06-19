@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="UserData.txt" />
+  </Folder>
+  <Project Path="Client/Client.csproj" />
+  <Project Path="LabWork13/Server.csproj" />
+</Solution>
